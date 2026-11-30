@@ -47,7 +47,7 @@ Computer Vision • ML System Design
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+###  Programming Languages
 
 <p>
 <img src="https://skillicons.dev/icons?i=python,c,cpp" />
